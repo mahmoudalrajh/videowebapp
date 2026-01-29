@@ -5,6 +5,7 @@
     "": {
       "name": "zoom_clone-main",
       "dependencies": {
+        "@vercel/speed-insights": "^1.3.1",
         "@zegocloud/zego-uikit-prebuilt": "^2.17.2",
         "next": "16.1.4",
         "react": "19.2.3",
@@ -288,6 +289,8 @@
     "@unrs/resolver-binding-win32-ia32-msvc": ["@unrs/resolver-binding-win32-ia32-msvc@1.11.1", "", { "os": "win32", "cpu": "ia32" }, "sha512-DCEI6t5i1NmAZp6pFonpD5m7i6aFrpofcp4LA2i8IIq60Jyo28hamKBxNrZcyOwVOZkgsRp9O2sXWBWP8MnvIQ=="],
 
     "@unrs/resolver-binding-win32-x64-msvc": ["@unrs/resolver-binding-win32-x64-msvc@1.11.1", "", { "os": "win32", "cpu": "x64" }, "sha512-lrW200hZdbfRtztbygyaq/6jP6AKE8qQN2KvPcJ+x7wiD038YtnYtZ82IMNJ69GJibV7bwL3y9FgK+5w/pYt6g=="],
+
+    "@vercel/speed-insights": ["@vercel/speed-insights@1.3.1", "", { "peerDependencies": { "@sveltejs/kit": "^1 || ^2", "next": ">= 13", "react": "^18 || ^19 || ^19.0.0-rc", "svelte": ">= 4", "vue": "^3", "vue-router": "^4" }, "optionalPeers": ["@sveltejs/kit", "next", "react", "svelte", "vue", "vue-router"] }, "sha512-PbEr7FrMkUrGYvlcLHGkXdCkxnylCWePx7lPxxq36DNdfo9mcUjLOmqOyPDHAOgnfqgGGdmE3XI9L/4+5fr+vQ=="],
 
     "@zegocloud/zego-uikit-prebuilt": ["@zegocloud/zego-uikit-prebuilt@2.17.2", "", {}, "sha512-YFs6zqALQyhNu/O2wBaL2tNpmVQ6XSAhF60iQOkdJ0gkVhWUc7GUVxOTuX3QAoZJKXcL0lBNsC9KxoCo6nmwMg=="],
 
